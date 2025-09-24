@@ -1,7 +1,12 @@
 const express = require("express");
 const { requestOtp, verifyOtp } = require("../controllers/authController");
 const router = express.Router();
+const { registerUser } = require("../controllers/authController");
 
+//voters CRUD
+router.post("/register", registerUser);
+
+//otp
 router.post("/request-otp", requestOtp);
 router.post("/verify-otp", verifyOtp);
 

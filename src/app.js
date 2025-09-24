@@ -13,9 +13,9 @@ const receiptRoutes = require("./routes/receiptRoutes");
 app.use("/auth", authRoutes);
 app.use("/vote", voteRoutes);
 app.use("/receipt", receiptRoutes);
-app.use("/", (req, res) => {
-  res.send("Server started!");
-});
+// app.use("/", (req, res) => {
+//   res.send("Server started!");
+// });
 
 // Error handling middleware (optional)
 app.use((err, req, res, next) => {
