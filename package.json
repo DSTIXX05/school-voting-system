@@ -16,7 +16,7 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "cross-env NODE_ENV=development nodemon src/server.js"
+    "dev": "cross-env nodemon src/server.js"
   },
   "dependencies": {
     "cross-env": "^10.0.0",

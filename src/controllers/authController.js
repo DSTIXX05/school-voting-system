@@ -6,8 +6,8 @@ const sendEmail = require("../utils/sendEmail");
 const jwt = require("jsonwebtoken");
 
 exports.requestOtp = async (req, res) => {
-  const { email, studentId } = req.body;
-  const user = await User.findOne({ email, studentId });
+  const { email, student_ID } = req.body;
+  const user = await User.findOne({ email, student_ID });
   if (!user) return res.status(404).json({ msg: "User not found" });
 
   const otp = generateOtp();

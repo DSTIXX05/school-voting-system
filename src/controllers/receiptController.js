@@ -8,7 +8,7 @@ exports.getReceipt = async (req, res) => {
   res.json({
     ballotId: vote.ballotId,
     voterName: vote.voterId.name,
-    voterId: vote.voterId.studentId,
+    voterId: vote.voterId.student_ID,
     generatedAt: new Date(),
   });
 };
